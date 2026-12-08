@@ -11,7 +11,7 @@ Early days, but working: current Rust (Unity 6, `6000.3.x`) bundles load and par
 ## Quick start (GUI)
 
 1. Launch `AssetStudio.GUI`. The game selector (Options → Specify Game) defaults to **Rust**.
-2. `File → Load Rust bundles` auto-detects your Steam install and loads its `Bundles` folder. Or use `File → Load folder`/`Load file` to pick bundles manually — loading everything takes a while and a lot of RAM, so start with a single bundle such as `shared\items.preload.bundle` if you're exploring.
+2. `File → Load Rust` auto-detects your Steam install and loads its `Bundles` folder. Or use `File → Load folder`/`Load file` to pick bundles manually — loading everything takes a while and a lot of RAM, so start with a single bundle such as `shared\items.preload.bundle` if you're exploring.
 3. Browse the asset list or scene hierarchy, then export via the `Export` menu.
 
 ## Quick start (CLI)
@@ -24,7 +24,7 @@ AssetStudioCLI <input_path> <output_path> [options]
 
 ## Building
 
-Requires the .NET 8 SDK (targets `net7.0-windows` and `net8.0-windows`).
+Requires the .NET 8 SDK (targets `net8.0-windows`).
 
 ```
 dotnet build AssetStudio.sln -c Release
